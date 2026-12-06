@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Sorteio Espacial</title>
+    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="participe">
+  <header>
+    <h1>Participe do Sorteio Espacial</h1>
+        <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="missoes.html">Missões</a></li>
+        <li><a href="descobertas.html">Descobertas</a></li>
+        <li><a href="participe.html">Participe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="participate-intro">
+      <p>Cadastre-se para concorrer a um brinde exclusivo da NASA.</p>
+      <p><strong>Data do sorteio:</strong> <time datetime="2027-08-20">20 de agosto de 2027</time>. O vencedor será contatado por e-mail.</p>
+    </section>
+
+    <section class="form-card" aria-labelledby="form-title">
+      <h2 id="form-title">Formulário de inscrição</h2>
+      <p class="form-description">Para participar, precisamos apenas do seu nome e e-mail.</p>
+
+      <form id="cadastro" method="post" action="https://ivanpires.dev/processa.php" novalidate>
+        <fieldset>
+          <legend>Dados para contato</legend>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" autocomplete="name" aria-describedby="nome-erro" required>
+              <small class="field-error" id="nome-erro" aria-live="polite"></small>
+            </div>
+            <div class="form-field">
+              <label for="email">E-mail para contato</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-erro" required>
+              <small class="field-error" id="email-erro" aria-live="polite"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <p class="privacy-note">O endereço para envio do brinde será solicitado somente se você for sorteado.</p>
+        <button type="submit">Enviar inscrição</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Créditos: Leonardo Araujo Tobias.</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,611 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, sans-serif;
+}
+
+body h1,
+body h2,
+body h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.02em;
+}
+
+body.inicio {
+    color: #f4f7ff;
+    background-image:
+        linear-gradient(rgba(8, 18, 38, 0.58), rgba(8, 18, 38, 0.78)),
+        url("Espaco 1.png");
+    background-position: center, center;
+    background-attachment: fixed;
+}
+
+body.inicio > header,
+body.inicio > main,
+body.inicio > footer {
+    width: min(1100px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+body.inicio > header {
+    padding: 2rem 0 1rem;
+    text-align: center;
+}
+
+body.inicio h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+body.inicio nav {
+    margin-top: 1.5rem;
+}
+
+body.inicio nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    list-style: none;
+}
+
+body.inicio nav a,
+body.inicio a {
+    color: #a9d8ff;
+}
+
+body.inicio nav a {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+body.inicio nav a:hover,
+body.inicio nav a:focus-visible {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+body.inicio main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 1rem 0 2rem;
+}
+
+body.inicio main section {
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+    background: rgba(8, 18, 38, 0.72);
+    line-height: 1.65;
+}
+
+body.inicio main section:nth-child(3) {
+    grid-column: 1 / -1;
+}
+
+body.inicio main h2 {
+    margin-bottom: 0.75rem;
+}
+
+body.inicio main p,
+body.inicio main ul,
+body.inicio main blockquote {
+    margin-bottom: 0.75rem;
+}
+
+body.inicio main ul {
+    padding-left: 1.25rem;
+}
+
+body.inicio blockquote {
+    padding-left: 1rem;
+    border-left: 3px solid #a9d8ff;
+    font-style: italic;
+}
+
+body.inicio figure {
+    margin-top: 1rem;
+}
+
+body.inicio figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+}
+
+body.inicio figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+body.inicio > footer {
+    padding: 0 0 2rem;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    body.inicio {
+        background-attachment: scroll;
+    }
+
+    body.inicio main {
+        grid-template-columns: 1fr;
+    }
+
+    body.inicio main section:nth-child(3) {
+        grid-column: auto;
+    }
+
+    body.inicio main section {
+        padding: 1.25rem;
+    }
+}
+
+body.descobertas {
+    color: #f4f7ff;
+    background-image:
+        linear-gradient(rgba(8, 18, 38, 0.58), rgba(8, 18, 38, 0.78)),
+        url("Espaco 3.jpg");
+    background-position: center, center;
+    background-attachment: fixed;
+}
+
+body.descobertas > header,
+body.descobertas > main,
+body.descobertas > footer {
+    width: min(1100px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+body.descobertas > header {
+    padding: 2rem 0 1rem;
+    text-align: center;
+}
+
+body.descobertas h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+body.descobertas nav {
+    margin-top: 1.5rem;
+}
+
+body.descobertas nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    list-style: none;
+}
+
+body.descobertas nav a,
+body.descobertas a {
+    color: #a9d8ff;
+}
+
+body.descobertas nav a {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+body.descobertas nav a:hover,
+body.descobertas nav a:focus-visible {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+body.descobertas main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 1rem 0 2rem;
+}
+
+body.descobertas main section {
+    min-width: 0;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+    background: rgba(8, 18, 38, 0.72);
+    line-height: 1.65;
+}
+
+body.descobertas main section:nth-child(2) {
+    grid-column: 1 / -1;
+    overflow-x: auto;
+}
+
+body.descobertas main h2 {
+    margin-bottom: 0.75rem;
+}
+
+body.descobertas main p {
+    margin-bottom: 0.75rem;
+}
+
+body.descobertas table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+body.descobertas caption {
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+body.descobertas th,
+body.descobertas td {
+    padding: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+body.descobertas thead th {
+    background: rgba(169, 216, 255, 0.16);
+}
+
+body.descobertas > footer {
+    padding: 0 0 2rem;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    body.descobertas {
+        background-attachment: scroll;
+    }
+
+    body.descobertas main {
+        grid-template-columns: 1fr;
+    }
+
+    body.descobertas main section:nth-child(2) {
+        grid-column: auto;
+    }
+
+    body.descobertas main section {
+        padding: 1.25rem;
+    }
+}
+
+body.missoes {
+    color: #f4f7ff;
+    background-image:
+        linear-gradient(rgba(8, 18, 38, 0.58), rgba(8, 18, 38, 0.78)),
+        url("Espaco 2.jfif");
+    background-position: center, center;
+    background-attachment: fixed;
+}
+
+body.missoes > header,
+body.missoes > main,
+body.missoes > footer {
+    width: min(1000px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+body.missoes > header {
+    padding: 2rem 0 1rem;
+    text-align: center;
+}
+
+body.missoes h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+body.missoes nav {
+    margin-top: 1.5rem;
+}
+
+body.missoes nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    list-style: none;
+}
+
+body.missoes nav a,
+body.missoes a {
+    color: #a9d8ff;
+}
+
+body.missoes nav a {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+body.missoes nav a:hover,
+body.missoes nav a:focus-visible {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+body.missoes main {
+    padding: 1rem 0 2rem;
+}
+
+body.missoes article {
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+    background: rgba(8, 18, 38, 0.72);
+    line-height: 1.65;
+}
+
+body.missoes article h2,
+body.missoes article h3 {
+    margin-bottom: 0.75rem;
+}
+
+body.missoes article p,
+body.missoes article ol,
+body.missoes article dl {
+    margin-bottom: 1rem;
+}
+
+body.missoes article ol,
+body.missoes article dl {
+    padding-left: 1.5rem;
+}
+
+body.missoes article dt {
+    font-weight: bold;
+}
+
+body.missoes article dd {
+    margin: 0 0 0.75rem 1rem;
+}
+
+body.missoes iframe {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto 1rem;
+    border: 0;
+    border-radius: 0.75rem;
+}
+
+body.missoes > footer {
+    padding: 0 0 2rem;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    body.missoes {
+        background-attachment: scroll;
+    }
+
+    body.missoes article {
+        padding: 1.25rem;
+    }
+}
+
+body.participe {
+    color: #f4f7ff;
+    background-image:
+        linear-gradient(rgba(8, 18, 38, 0.58), rgba(8, 18, 38, 0.78)),
+        url("Espaco 4.webp");
+    background-position: center, center;
+    background-attachment: fixed;
+}
+
+body.participe > header,
+body.participe > main,
+body.participe > footer {
+    width: min(900px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+body.participe > header:first-of-type {
+    padding: 2rem 0 1rem;
+    text-align: center;
+}
+
+body.participe h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+body.participe nav {
+    margin-top: 1.5rem;
+}
+
+body.participe nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    list-style: none;
+}
+
+body.participe nav a {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+    color: #a9d8ff;
+    text-decoration: none;
+}
+
+body.participe nav a:hover,
+body.participe nav a:focus-visible {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+body.participe main {
+    display: grid;
+    gap: 1.25rem;
+    padding: 1rem 0 2rem;
+}
+
+body.participe .participate-intro,
+body.participe .form-card {
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+    background: rgba(8, 18, 38, 0.72);
+    line-height: 1.65;
+}
+
+body.participe .participate-intro {
+    text-align: center;
+}
+
+body.participe .participate-intro p + p {
+    margin-top: 0.75rem;
+}
+
+body.participe .form-card {
+    background: rgba(8, 18, 38, 0.78);
+}
+
+body.participe .form-card h2 {
+    margin-bottom: 0.4rem;
+}
+
+body.participe .form-description {
+    margin-bottom: 1.25rem;
+    color: #d3ddf0;
+}
+
+body.participe form {
+    display: grid;
+    gap: 1rem;
+}
+
+body.participe > footer {
+    padding-bottom: 2rem;
+    text-align: center;
+}
+
+body.participe fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 0.75rem;
+}
+
+body.participe legend {
+    padding: 0 0.4rem;
+    font-weight: bold;
+}
+
+body.participe .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+body.participe .form-field {
+    min-width: 0;
+}
+
+body.participe label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+body.participe input,
+body.participe select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 2.5rem;
+    padding: 0.5rem 0.65rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 0.4rem;
+    background: #f4f7ff;
+    color: #101a2d;
+    font: inherit;
+}
+
+body.participe input:focus,
+body.participe select:focus {
+    outline: 3px solid rgba(169, 216, 255, 0.55);
+    outline-offset: 2px;
+}
+
+body.participe input[aria-invalid="true"] {
+    border-color: #ff9a9a;
+}
+
+body.participe .field-error {
+    display: block;
+    margin-top: 0.35rem;
+    color: #ffb4b4;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+body.participe .field-error:empty {
+    display: none;
+}
+
+body.participe .privacy-note {
+    margin: 0;
+    color: #d3ddf0;
+    font-size: 0.9rem;
+}
+
+body.participe button {
+    min-height: 2.75rem;
+    justify-self: start;
+    padding: 0.7rem 1.5rem;
+    border: 0;
+    border-radius: 999px;
+    background: #a9d8ff;
+    color: #101a2d;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+body.participe button:hover,
+body.participe button:focus-visible {
+    background: #d3ebff;
+}
+
+@media (max-width: 800px) {
+    body.participe {
+        background-attachment: scroll;
+    }
+
+    body.participe .participate-intro,
+    body.participe .form-card {
+        padding: 1.25rem;
+    }
+}
+
+@media (max-width: 600px) {
+    body.participe .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body.participe button {
+        width: 100%;
+        justify-self: stretch;
+    }
+}
